@@ -5,9 +5,9 @@
   "scripts": {
     "postinstall": "npm install express",
     "preinstall": "npm install --save vue-moment",
-    "start": "node server.js",
+    "start": "node init && node server.js",
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
+    "build": "node init && vue-cli-service build",
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
